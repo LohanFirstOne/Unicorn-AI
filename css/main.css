@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+nav {
+	display: flex;
+	flex-direction: row;
+	background-color: #9260e8;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px;
+}
+.mobilenone {
+	display: none;
+}
+.find {
+	font-family: "Poppins";
+	font-weight: 700;
+	color: white;
+	line-height: 48px;
+	font-size: 42px;
+}
+header {
+	background-color: #9260e8;
+	padding: 25px;
+}
+
+.wave {
+	transform: rotate(180deg);
+}
+
+.head-text {
+	font-family: "Poppins";
+	color: white;
+	width: 60%;
+}
+
+main {
+	display: f;
+	gap: 25px;
+}
